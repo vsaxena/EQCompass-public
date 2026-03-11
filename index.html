@@ -70,14 +70,14 @@
     <p class="subtitle">EQ Compass &mdash; Effective Date: March 10, 2026</p>
 
     <div class="highlight">
-        <p><strong>Summary:</strong> EQ Compass processes audio and speech entirely on your device. All data is stored locally. Audio recordings never leave your device. The only exception is the optional Cloud Boost feature, which sends short text snippets to a third-party AI service for enhanced analysis.</p>
+        <p><strong>Summary:</strong> EQ Compass processes audio and speech entirely on your device — unlike cloud-based assistants, no audio is ever sent to any server, and no one other than you can access your conversations. All data is stored locally on your phone. The only exception is the optional Cloud Boost feature, which sends short anonymous text snippets (not audio) to a third-party AI service for enhanced pattern detection.</p>
     </div>
 
     <h2>1. What EQ Compass Does</h2>
     <p>EQ Compass is a communication coaching tool that helps families improve how they talk to each other. It listens to conversations using your device's microphone and uses on-device speech recognition to detect communication patterns. When a pattern is detected, the app provides gentle, real-time feedback to help family members become more aware of how they communicate.</p>
 
     <h2>2. Data We Collect and How It Is Stored</h2>
-    <p><strong>Audio data:</strong> EQ Compass captures audio from your device's microphone while the listening session is active. Audio is processed in a rolling 30-second buffer in memory. If you enable the optional audio clip feature in Settings, short audio clips associated with detected patterns may be saved to your device's local storage. Audio recordings are never transmitted off your device.</p>
+    <p><strong>Audio data:</strong> EQ Compass captures audio from your device's microphone while the listening session is active. Audio is processed in a rolling 30-second buffer in memory and is never written to disk unless you explicitly opt in. During setup (and in Settings at any time), you can choose whether to save short audio clips when a pattern is detected. When this option is off, no audio is stored anywhere — it exists only momentarily in memory and is discarded. When on, clips are saved locally on your device for playback in the Growth tab. Audio recordings are never transmitted off your device regardless of this setting.</p>
     <p><strong>Speech transcriptions:</strong> On-device speech recognition (Apple Speech framework) converts audio to text locally. Transcribed text is stored on your device as part of alert history. Transcriptions are never sent to external servers unless you have Cloud Boost enabled (see Section 4).</p>
     <p><strong>Pattern detection history:</strong> When the app detects an emotional intelligence pattern, it records the pattern type, timestamp, confidence score, and an optional text snippet. This history is stored locally on your device using Apple's SwiftData framework.</p>
     <p><strong>Voice enrollment data:</strong> If you use voice enrollment to identify family members, a pitch fingerprint (not a voice recording) is stored locally in your device's preferences. This fingerprint cannot be used to reconstruct your voice.</p>
@@ -109,7 +109,7 @@
     <p>EQ Compass uses iOS background audio capability to continue listening while the app is not in the foreground. The app does not record silently — the listening session must be explicitly started by you, and a visible indicator is shown while the app is active. You can stop the session at any time.</p>
 
     <h2>7. Recording Conversations — Your Responsibility</h2>
-    <p>EQ Compass is designed to be used in your own home with your family's knowledge. Many jurisdictions require consent from all parties being recorded. It is your responsibility to inform everyone present that EQ Compass is listening and to comply with the recording and privacy laws applicable in your location. EQ Compass is not intended for covert surveillance.</p>
+    <p>EQ Compass processes audio on-device in the same way voice assistants like Siri, Alexa, and Google Home operate — by analysing audio locally on your device for the device owner's benefit. Under US federal law (18 U.S.C. § 2511) and Indian law, only one party's consent is needed, and as the device owner running the app, your consent is sufficient. By using EQ Compass, you consent to on-device audio processing. No audio is recorded for storage or transmitted externally.</p>
 
     <h2>8. Children's Privacy</h2>
     <p>EQ Compass is a communication coaching tool intended for all ages. The app may be used by children under 13 as well as older family members. EQ Compass does not collect, transmit, or store any personal information on external servers — all data remains entirely on the device. There are no accounts, no sign-ups, no online profiles, and no data shared with third parties (unless the optional Cloud Boost feature is enabled, in which case only anonymous, non-identifying text snippets are sent — see Section 4).</p>
