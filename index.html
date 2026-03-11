@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQ Compass — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background: #f5f5f7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: #6e6e73;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            color: #1d1d1f;
+        }
+        p {
+            margin-bottom: 1rem;
+            color: #424245;
+        }
+        ul {
+            margin: 0.5rem 0 1rem 1.5rem;
+            color: #424245;
+        }
+        li { margin-bottom: 0.4rem; }
+        .highlight {
+            background: #f0f7ff;
+            border-left: 4px solid #007aff;
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.25rem 0;
+        }
+        .highlight p { margin-bottom: 0; color: #1d1d1f; }
+        .contact { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #e5e5e7; }
+        .footer { margin-top: 2rem; color: #86868b; font-size: 0.85rem; text-align: center; }
+        @media (max-width: 600px) {
+            .container { padding: 2rem 1.25rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">EQ Compass &mdash; Effective Date: March 10, 2026</p>
+
+    <div class="highlight">
+        <p><strong>Summary:</strong> EQ Compass processes audio and speech entirely on your device. All data is stored locally. Audio recordings never leave your device. The only exception is the optional Cloud Boost feature, which sends short text snippets to a third-party AI service for enhanced analysis.</p>
+    </div>
+
+    <h2>1. What EQ Compass Does</h2>
+    <p>EQ Compass is a family emotional intelligence coaching app. It listens to conversations using your device's microphone and uses on-device speech recognition to detect communication patterns. When a pattern is detected, the app provides gentle, real-time coaching nudges to help improve how family members communicate.</p>
+
+    <h2>2. Data We Collect and How It Is Stored</h2>
+    <p><strong>Audio data:</strong> EQ Compass captures audio from your device's microphone while the listening session is active. Audio is processed in a rolling 30-second buffer in memory. If you enable the optional audio clip feature in Settings, short audio clips associated with detected patterns may be saved to your device's local storage. Audio recordings are never transmitted off your device.</p>
+    <p><strong>Speech transcriptions:</strong> On-device speech recognition (Apple Speech framework) converts audio to text locally. Transcribed text is stored on your device as part of alert history. Transcriptions are never sent to external servers unless you have Cloud Boost enabled (see Section 4).</p>
+    <p><strong>Pattern detection history:</strong> When the app detects an emotional intelligence pattern, it records the pattern type, timestamp, confidence score, and an optional text snippet. This history is stored locally on your device using Apple's SwiftData framework.</p>
+    <p><strong>Voice enrollment data:</strong> If you use voice enrollment to identify family members, a pitch fingerprint (not a voice recording) is stored locally in your device's preferences. This fingerprint cannot be used to reconstruct your voice.</p>
+    <p><strong>Settings and preferences:</strong> Your app settings, family member profiles, and coaching preferences are stored locally on your device.</p>
+
+    <h2>3. Data That Never Leaves Your Device</h2>
+    <ul>
+        <li>Raw audio recordings</li>
+        <li>Voice enrollment fingerprints</li>
+        <li>Family member profiles and settings</li>
+        <li>Pattern detection history (unless Cloud Boost is enabled)</li>
+    </ul>
+
+    <h2>4. Cloud Boost (Optional Third-Party Processing)</h2>
+    <p>EQ Compass includes an optional feature called Cloud Boost that uses the Claude AI service, provided by Anthropic, PBC, to improve detection of nuanced communication patterns such as sarcasm and topic deflection.</p>
+    <p><strong>When Cloud Boost is enabled:</strong></p>
+    <ul>
+        <li>Short text snippets (up to 120 words) of transcribed conversation are sent to Anthropic's servers via encrypted HTTPS connection</li>
+        <li>Requests are rate-limited to a maximum of one every 15 seconds per pattern type</li>
+        <li>No audio, voice data, names, or personal identifiers are included in these requests</li>
+        <li>Anthropic's data processing is governed by their privacy policy at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></li>
+    </ul>
+    <p><strong>When Cloud Boost is disabled:</strong> All processing happens entirely on your device. No data of any kind is transmitted externally. You can disable Cloud Boost globally in Settings or per family member in their individual profile.</p>
+
+    <h2>5. API Key Storage</h2>
+    <p>If you provide a personal API key for Cloud Boost, it is stored in your device's secure Keychain — the same encrypted storage iOS uses for passwords. The key is never written to files, logs, or transmitted anywhere other than directly to Anthropic's API endpoint.</p>
+
+    <h2>6. Background Listening</h2>
+    <p>EQ Compass uses iOS background audio capability to continue listening while the app is not in the foreground. The app does not record silently — the listening session must be explicitly started by you, and a visible indicator is shown while the app is active. You can stop the session at any time.</p>
+
+    <h2>7. Recording Conversations — Your Responsibility</h2>
+    <p>EQ Compass is designed to be used in your own home with your family's knowledge. Many jurisdictions require consent from all parties being recorded. It is your responsibility to inform everyone present that EQ Compass is listening and to comply with the recording and privacy laws applicable in your location. EQ Compass is not intended for covert surveillance.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>EQ Compass is a family communication tool intended for all ages. The app may be used by children under 13 as well as older family members. EQ Compass does not collect, transmit, or store any personal information on external servers — all data remains entirely on the device. There are no accounts, no sign-ups, no online profiles, and no data shared with third parties (unless the optional Cloud Boost feature is enabled, in which case only anonymous, non-identifying text snippets are sent — see Section 4).</p>
+    <p>Because no personal information is collected from any user, the app complies with the Children's Online Privacy Protection Act (COPPA) and similar regulations. We recommend that a parent or guardian set up the app and configure family member profiles. Parents and guardians are responsible for supervising use and ensuring the app is used in accordance with applicable laws.</p>
+
+    <h2>9. Data Retention and Deletion</h2>
+    <p>All data stored by EQ Compass resides on your device. You have full control over your data:</p>
+    <ul>
+        <li>Delete individual alert events from the History tab</li>
+        <li>Delete all saved audio clips from Settings</li>
+        <li>Remove voice enrollment data from Settings</li>
+        <li>Uninstalling the app removes all locally stored data</li>
+    </ul>
+
+    <h2>10. No Tracking, No Analytics, No Advertising</h2>
+    <p>EQ Compass does not include any analytics SDKs, advertising frameworks, or user tracking. We do not collect usage statistics, crash reports, or behavioral data. The app does not use cookies or tracking identifiers of any kind.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>If we make material changes to this privacy policy, we will update this page and revise the effective date above. We encourage you to review this policy periodically.</p>
+
+    <div class="contact">
+        <h2>12. Contact</h2>
+        <p>If you have questions about this privacy policy or EQ Compass's data practices, you can reach us at:</p>
+        <p><strong>Email:</strong> vikramsaxena@me.com</p>
+    </div>
+
+    <p class="footer">&copy; 2026 Vikram Saxena. All rights reserved.</p>
+
+</div>
+</body>
+</html>
